@@ -1,0 +1,66 @@
+SAMPLE RECORDS FOR entities.md
+
+category
+
+category_id,name,description
+
+C001,electronics,electronic_devices and gadgets
+C002,unga & cereals,flour,rice,wheat,and cereal products
+C003,household goods,cleaning supplies and home essentials
+C004,beverages,drinks including juices,soft drinks, and water
+C005,personal_careee,hygiene and personal care products.
+
+
+products
+
+product_code, name, description, unit_price, quantity_in_stock, category_id
+
+P001,Samsung TV 55",55-inch smart TV with HDR,45000,10,C001
+P002,Tiger rice 2kg,2kg bag of premium rice,350,200,C002
+P003,Detergent 1L,1L top-grade washing detergent,450,150,C003
+P004,Coca-Cola 500ml,500ml bottle of Coca-Cola,65,300,C004
+P005,Dettol Soap,200g bar of Dettol antibacterial soap,85,250,C005
+P006,Maggi Unga 2kg,2kg bag of maize flour (unga),280,500,C002
+P007,HP Laptop 15",15-inch HP laptop with 8GB RAM,55000,15,C001
+P008,Aware Tea 500g,500g pack of Aware black tea,420,180,C002
+P009,Sunlight Bar,350g bar of Sunlight soap,55,400,C003
+P010,Fanta 500ml,500ml bottle of Fanta orange,60,300,C004
+
+
+customer
+ 
+customer_id,full_name,email_address,phone_number
+
+C001,John Kamau,john.kamau@email.com,0712 345 678
+C002,Mary Wanjiku,mary.wanjiku@email.com,0723 456 789
+C003,Peter Ochieng,peter.ochieng@email.com,0734 567 890
+C004,Grace Akinyi,grace.akinyi@email.com,0745 678 901
+C005,Brian Mwangi,brian.mwangi@email.com,0756 789 012
+
+
+order
+
+order_number,order_date,status,quantity_ordered,customer_id,product_id,staff_id
+
+O001,2024-01-15,Pending,2,C001,P001,S001
+O002,2024-01-16,Shipped,5,C002,P002,S002
+O003,2024-01-17,Delivered,1,C003,P007,S003
+O004,2024-01-18,Pending,10,C001,P003,S001
+O005,2024-01-19,Shipped,3,C004,P005,S004
+O006,2024-01-20,Delivered,20,C002,P006,S002
+O007,2024-01-21,Pending,1,C005,P004,S005
+O008,2024-01-22,Shipped,15,C003,P008,S003
+O009,2024-01-23,Delivered,50,C001,P009,S001
+O010,2024-01-24,Pending,5,C004,P010,S004
+
+
+staff
+
+staff_id,name,role
+
+S001,Brian Omondi,Cashier
+S002,Grace Akinyi,Warehouse Attendant
+S003,Peter Mwangi,M-Pesa Reconciliation Clerk
+S004,Faith Nyambura,Warehouse Attendant
+S005,David Kipchoge,Cashier
+
